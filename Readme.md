@@ -55,7 +55,7 @@ The environment contains **dynamic obstacles**, forcing the RL agent to continuo
 * Predator visualization
 * Dynamic maze rendering
 
----
+
 
 # Environment Design
 
@@ -85,7 +85,7 @@ Action space:
 4 → Stay
 ```
 
----
+
 
 # Reward Function
 
@@ -103,7 +103,7 @@ This encourages:
 * predator avoidance
 * escape behavior
 
----
+
 
 # Curriculum Learning
 
@@ -142,7 +142,7 @@ dynamic walls
 
 This curriculum helps stabilize reinforcement learning training.
 
----
+
 
 # Project Structure
 
@@ -169,15 +169,15 @@ maze-agent/
 └── README.md
 ```
 
----
+
 
 # Installation
 
 Clone the repository:
 
 ```
-git clone https://github.com/yourusername/rl-maze-agent.git
-cd rl-maze-agent
+git clone https://github.com/Carol-here/RL-MazeSolverAgent.git
+cd RL-MazeSolverAgent
 ```
 
 Install dependencies:
@@ -186,9 +186,11 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
----
+
 
 # Training the Agent
+
+To train your own agent run the below commands
 
 Run:
 
@@ -200,23 +202,25 @@ Training uses **Recurrent PPO** with parallel environments.
 
 The agent is trained for **~15 million timesteps**.
 
----
+
 
 # Running the Simulation
 
+If you want to see how the agent runs, you can visually see using my policy file
+
 Launch the PyBullet visualizer:
-
-```
-python visualization/pybullet_visualizer.py
-```
-
-Optional visualizer with predator path display:
 
 ```
 python visualization/pybullet_visualizer1.py
 ```
 
----
+Optional visualizer with predator path display:
+
+```
+python visualization/pybullet_visualizer.py
+```
+
+
 
 # Simulation Behavior
 
@@ -231,9 +235,9 @@ Predator Agent:
 
 * computes shortest path to explorer
 * adapts to maze changes
-* attempts to intercept explorer
+* attempts to intercept explorer 
 
----
+
 
 # Technologies Used
 
@@ -244,7 +248,7 @@ Predator Agent:
 * PyBullet
 * NumPy
 
----
+
 
 # Example Demo
 
@@ -255,7 +259,6 @@ The simulation shows:
 * Dynamic maze updates
 * Optional A* path visualization
 
----
 
 # Future Improvements
 
@@ -267,13 +270,13 @@ Possible extensions:
 * Larger maze environments
 * Performance evaluation metrics
 
----
+
 
 # License
 
 This project is open-source and available under the MIT License.
 
----
+
 
 # Author
 

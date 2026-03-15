@@ -19,7 +19,6 @@ tensorboard/
 runs/
 
 checkpoints/
-*.zip
 
 .ipynb_checkpoints
 
